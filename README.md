@@ -1,25 +1,21 @@
-# Niño G. Degamo — Virtual Assistant Portfolio
+# Niño G. Degamo — VA Sample Works
 
-A responsive, single-page portfolio website for Administrative VA, Creative VA, and Social Media VA services.
+This folder contains nine demonstration deliverables across Administrative VA, Creative VA, and Social Media VA.
 
-## Publish with GitHub Pages
+**Important:** These are self-initiated portfolio samples using fictional businesses, names, and scenarios. They are not client commissions, testimonials, or claims of paid experience.
 
-1. Sign in to GitHub and create a **new public repository** named `nino-degamo-portfolio`.
-2. Keep the repository empty (do not add a README, license, or `.gitignore` during creation).
-3. Open the repository, choose **Add file → Upload files**, and upload `index.html` and this `README.md` from this folder.
-4. Select **Commit changes**.
-5. Open **Settings → Pages**.
-6. Under **Build and deployment**, choose **Deploy from a branch**.
-7. Set the branch to **main** and the folder to **/(root)**, then click **Save**.
-8. Wait a few minutes and refresh the Pages section. GitHub will show your public website address, usually:
-   `https://YOUR-GITHUB-USERNAME.github.io/nino-degamo-portfolio/`
+## Files
+### Administrative VA
+- Admin_Tracker_and_Expense_Sample.xlsx
+- Meeting_Minutes_Sample.docx
+- Weekly_Work_Planner_Sample.pdf
 
-## Before sharing
+### Creative VA
+- Creative_Sample_Collection.pdf (three original design briefs and copy/layout directions)
 
-- Replace any placeholder contact details in `index.html` with a professional email address and other contact details you want public.
-- Review the sample projects and keep them clearly identified as demonstration work unless they are based on real client projects.
-- Add the published GitHub Pages URL to Facebook under **Edit profile → Links → Add website**.
+### Social Media VA
+- 7_Day_Social_Content_Calendar.xlsx
+- Social_Caption_Bank_Sample.docx
 
-## Update the website
-
-Edit `index.html` in the repository and commit the changes. GitHub Pages will redeploy automatically.
+## Suggested portfolio wording
+“Selected demonstration projects created to showcase my workflow, organization, content planning, and creative support skills.”
